@@ -33,8 +33,6 @@ class VehicleRegistry
   end
 
 
-
-
 v = VehicleRegistry.new
 
 RSpec.describe VehicleRegistry do
